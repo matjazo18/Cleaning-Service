@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>CleanLine Ljubljana — Profesionalna čistoča za pisarne, apartmaje in domove</title>
-<meta name="description" content="CleanLine Ljubljana — premium čistilni servis za pisarne, apartmaje in stanovanja v Ljubljani in okolici. Zanesljivo, diskretno, profesionalno." />
+<title>CleanLine Ljubljana — Čistilni servis in prevozi | Ljubljana in vsa Slovenija</title>
+<meta name="description" content="CleanLine Ljubljana — čistilni servis in kombi prevozi. Čiščenje pisarn, apartmajev in domov v Ljubljani, prevozi po vsej Sloveniji (0,70 €/km), selitve in odvoz kosovnih odpadkov." />
 <meta name="google-site-verification" content="OGJfa-1F7W9orrAAhXeLS3EYqWClzkcdTXD11Cy8WUQ" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.cleanlineljubljana.si/" />
-<meta property="og:title" content="CleanLine Ljubljana — Profesionalna čistoča za pisarne, apartmaje in domove" />
-<meta property="og:description" content="Premium čistilni servis za pisarne, apartmaje in stanovanja v Ljubljani in okolici. Zanesljivo, diskretno, profesionalno." />
+<meta property="og:title" content="CleanLine Ljubljana — Čistilni servis in prevozi" />
+<meta property="og:description" content="Čiščenje pisarn, apartmajev in domov v Ljubljani ter kombi prevozi po vsej Sloveniji — selitve in odvoz kosovnih odpadkov. 0,70 €/km." />
 <meta property="og:image" content="https://www.cleanlineljubljana.si/assets/hero-room.png" />
 <meta property="og:locale" content="sl_SI" />
 <meta property="og:site_name" content="CleanLine Ljubljana" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="CleanLine Ljubljana — Profesionalna čistoča za pisarne, apartmaje in domove" />
-<meta name="twitter:description" content="Premium čistilni servis za pisarne, apartmaje in stanovanja v Ljubljani in okolici." />
+<meta name="twitter:title" content="CleanLine Ljubljana — Čistilni servis in prevozi" />
+<meta name="twitter:description" content="Čistilni servis v Ljubljani ter kombi prevozi, selitve in odvoz kosovnih odpadkov po vsej Sloveniji." />
 <meta name="twitter:image" content="https://www.cleanlineljubljana.si/assets/hero-room.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -65,6 +65,22 @@
         "@type": "Answer",
         "text": "Pri rednih obiskih praviloma pošiljamo isto ekipo."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kako se obračuna kombi prevoz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prevoz s kombijem obračunamo po prevoženem kilometru — 0,70 €/km. Pred izvedbo vam povemo okvirno število kilometrov in končno ceno."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Opravljate tudi selitve in odvoz kosovnih odpadkov?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Selimo stanovanja in pisarne ter odpeljemo kosovne odpadke — staro pohištvo, gospodinjske aparate in navlako iz kleti, garaž ali podstrešij. Za oboje pripravimo fiksno ponudbo vnaprej."
+      }
     }
   ]
 }
@@ -74,7 +90,7 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "CleanLine Ljubljana",
-  "description": "Premium čistilni servis za pisarne, apartmaje in stanovanja v Ljubljani in okolici. Zanesljivo, diskretno, profesionalno.",
+  "description": "Čistilni servis in prevozi. Čiščenje pisarn, apartmajev in stanovanj v Ljubljani in okolici ter kombi prevozi, selitve in odvoz kosovnih odpadkov po vsej Sloveniji.",
   "url": "https://www.cleanlineljubljana.si",
   "telephone": "+38630254747",
   "email": "cleanlineljubljana@gmail.com",
@@ -87,9 +103,43 @@
     "postalCode": "1000",
     "addressCountry": "SI"
   },
-  "areaServed": {
-    "@type": "City",
-    "name": "Ljubljana"
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Ljubljana"
+    },
+    {
+      "@type": "Country",
+      "name": "Slovenija"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Storitve CleanLine Ljubljana",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Čiščenje pisarn, apartmajev in stanovanj", "areaServed": "Ljubljana z okolico" }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Kombi prevozi po Sloveniji", "areaServed": "Slovenija" },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "0.70",
+          "priceCurrency": "EUR",
+          "unitText": "km"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Selitve stanovanj in pisarn", "areaServed": "Slovenija" }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": { "@type": "Service", "name": "Odvoz kosovnih odpadkov", "areaServed": "Slovenija" }
+      }
+    ]
   },
   "openingHoursSpecification": [
     {
@@ -465,21 +515,23 @@ button{ font:inherit; cursor:pointer; }
    SERVICES
    ========================================================= */
 .services{ padding: 110px 0 110px; background: var(--bg); }
+
+/* 4-column rhythm: featured card fills the full row, the four
+   supporting cards sit on one perfectly even row below it. */
 .services__grid{
   display:grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
 }
+
 .svc{
-  grid-column: span 2;
   background:#fff;
   border:1px solid var(--line);
   border-radius: var(--radius-lg);
-  padding: 28px 26px 24px;
+  padding: 32px;
   display:flex; flex-direction:column;
   transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .35s ease;
   position:relative;
-  min-height: 260px;
 }
 .svc:hover{
   transform: translateY(-3px);
@@ -487,12 +539,26 @@ button{ font:inherit; cursor:pointer; }
   background: linear-gradient(180deg, #fff 0%, var(--aqua-100) 130%);
   box-shadow: var(--shadow-pop);
 }
+
+/* ---- featured card ---- */
 .svc--lg{
-  grid-column: span 3;
-  grid-row: span 2;
-  background: linear-gradient(180deg, #fff, #fff 60%, var(--aqua-100));
+  grid-column: 1 / -1;
+  display:grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  align-items:start;
+  gap: 48px;
+  background: linear-gradient(120deg, #fff 0%, #fff 55%, var(--aqua-100) 140%);
 }
-.svc--lg:hover{ background: linear-gradient(180deg, #fff, var(--aqua-100)); }
+.svc--lg:hover{
+  transform:none;
+  background: linear-gradient(120deg, #fff 0%, #fff 40%, var(--aqua-100) 130%);
+}
+.svc__main{ display:flex; flex-direction:column; align-items:flex-start; }
+.svc__head{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:16px; width:100%;
+  margin-bottom: 18px;
+}
 
 .svc__icon{
   width:52px; height:52px;
@@ -500,41 +566,63 @@ button{ font:inherit; cursor:pointer; }
   background: rgba(57,214,232,0.10);
   color: var(--cyan-600);
   display:flex; align-items:center; justify-content:center;
+  flex:none;
   margin-bottom: 18px;
 }
+.svc__head .svc__icon{ margin-bottom:0; }
 .svc__icon svg{ width:28px; height:28px; }
 
 .svc__tag{
-  position:absolute; top:22px; right:22px;
   font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;
   color: var(--gold-500);
-  padding: 4px 10px;
+  padding: 5px 12px;
   border:1px solid rgba(197,161,90,0.4);
   border-radius:999px;
   background: rgba(197,161,90,0.06);
+  white-space:nowrap;
 }
 
 .svc__title{
-  font-size:22px; font-weight:700; letter-spacing:-0.015em;
-  margin: 0 0 8px;
+  font-size:21px; font-weight:700; letter-spacing:-0.015em;
+  line-height:1.25;
+  margin: 0 0 10px;
 }
+.svc--lg .svc__title{ font-size:27px; }
 .svc__desc{
-  font-size:15px; color:var(--ink-500);
-  margin:0 0 18px;
+  font-size:15px; line-height:1.6; color:var(--ink-500);
+  margin:0 0 24px;
   text-wrap: pretty;
 }
+.svc--lg .svc__desc{ font-size:16px; max-width:42ch; }
+
+/* ---- "kaj vključuje" panel inside the featured card ---- */
+.svc__panel{
+  background: rgba(57,214,232,0.06);
+  border:1px solid rgba(57,214,232,0.18);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+}
+.svc__panel-label{
+  font-size:11.5px; font-weight:700;
+  letter-spacing:0.14em; text-transform:uppercase;
+  color: var(--ink-400);
+  margin-bottom:16px;
+}
 .svc__bullets{
-  list-style:none; padding:0; margin:0 0 22px;
-  display:flex; flex-direction:column; gap:8px;
-  font-size:14.5px; color:var(--ink-700);
+  list-style:none; padding:0; margin:0;
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap:12px 24px;
+  font-size:14.5px; line-height:1.45; color:var(--ink-700);
 }
 .svc__bullets li{ position:relative; padding-left:22px; }
 .svc__bullets li::before{
-  content:""; position:absolute; left:0; top:9px;
+  content:""; position:absolute; left:0; top:7px;
   width:10px; height:10px; border-radius:3px;
   background: var(--cyan-500);
   box-shadow: 0 0 0 4px rgba(57,214,232,0.14);
 }
+
 .svc__link{
   margin-top:auto;
   font-size:14.5px; font-weight:600;
@@ -546,23 +634,34 @@ button{ font:inherit; cursor:pointer; }
 .svc__link:hover span{ transform: translateX(4px); }
 
 .services__foot{
-  margin-top: 36px;
-  padding: 22px 26px;
+  margin-top: 20px;
+  padding: 24px 32px;
   border:1px dashed var(--line);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
   background:#fff;
   display:flex; align-items:center; justify-content:space-between;
   gap:24px;
   color:var(--ink-500);
   font-size:14.5px;
+  line-height:1.6;
 }
+.services__foot .link-cyan{ flex:none; }
 
+@media (max-width: 1100px){
+  .services__grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 980px){
-  .services__grid{ grid-template-columns: repeat(2, 1fr); }
-  .svc, .svc--lg{ grid-column: span 1; grid-row: auto; min-height: 0; }
+  .services{ padding: 80px 0; }
+  .svc--lg{ grid-template-columns: 1fr; gap:28px; }
+  .svc--lg .svc__desc{ max-width:none; margin-bottom:20px; }
+  .services__foot{ flex-direction:column; align-items:flex-start; gap:14px; }
 }
 @media (max-width: 560px){
   .services__grid{ grid-template-columns: 1fr; }
+  .svc{ padding: 26px 24px; }
+  .svc__bullets{ grid-template-columns: 1fr; gap:10px; }
+  .svc__panel{ padding: 20px; }
+  .services__foot{ padding: 22px 24px; }
 }
 
 /* =========================================================
@@ -1169,6 +1268,196 @@ button{ font:inherit; cursor:pointer; }
 }
 
 
+
+/* =========================================================
+   TRANSPORT — kombi prevozi, selitve, odvoz kosovnih odpadkov
+   ========================================================= */
+/* NOVO — najava nove storitve */
+.hero__new{
+  display:flex; width:fit-content; align-items:center; gap:12px;
+  margin: 26px 0 4px;
+  padding: 7px 16px 7px 7px;
+  border-radius:999px;
+  background: rgba(255,255,255,0.05);
+  border:1px solid rgba(124,238,242,0.28);
+  color:#fff; font-size:13.5px; font-weight:500;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.hero__new:hover{ border-color: var(--cyan-500); background: rgba(57,214,232,0.10); transform: translateY(-1px); }
+.hero__new-badge{
+  display:inline-flex; align-items:center;
+  background: var(--cyan-500); color: var(--navy-900);
+  font-size:11px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;
+  padding: 5px 11px; border-radius:999px;
+  box-shadow: 0 0 0 4px rgba(57,214,232,.14);
+}
+.hero__new-arrow{ color: var(--aqua-200); transition: transform .2s ease; }
+.hero__new:hover .hero__new-arrow{ transform: translateX(3px); }
+
+.nav__new{
+  display:inline-block; margin-left:6px;
+  font-size:9.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+  color: var(--navy-900); background: var(--cyan-500);
+  padding: 2px 6px; border-radius:999px; vertical-align:middle;
+}
+
+.section-eyebrow .is-new{
+  margin-left:10px;
+  font-size:10px; font-weight:800; letter-spacing:.14em;
+  color:#fff; background: var(--cyan-600);
+  padding: 3px 8px; border-radius:999px;
+}
+
+@media (max-width: 560px){
+  .hero__new{ font-size:12.5px; gap:9px; padding-right:13px; }
+}
+
+.hero__sub-link{
+  color: var(--aqua-200);
+  border-bottom:1px solid rgba(124,238,242,.35);
+  transition: border-color .2s ease;
+}
+.hero__sub-link:hover{ border-color: var(--aqua-200); }
+
+.transport{ padding: 110px 0; background: var(--bg-2); position:relative; }
+
+/* Row A — visual + summary, tops aligned. Row B — three even cards. */
+.transport__layout{
+  display:grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px; align-items:stretch;
+}
+.transport__visual{ position:relative; }
+.transport__photo{
+  position:relative;
+  height:100%;
+  border-radius: var(--radius-xl);
+  overflow:hidden;
+  border:1px solid var(--line);
+  background: linear-gradient(160deg, var(--navy-800), var(--navy-900));
+  box-shadow: var(--shadow-pop);
+  min-height: 340px;
+  aspect-ratio: 4 / 3;
+}
+.transport__photo img{
+  position:relative; z-index:1;
+  width:100%; height:100%; object-fit:cover; display:block;
+}
+.transport__photo.is-empty img{ display:none; }
+.transport__photo-ph{
+  position:absolute; inset:0; z-index:0;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px;
+  color: rgba(255,255,255,.65);
+  font-size:13px; letter-spacing:.14em; text-transform:uppercase; text-align:center; padding:0 28px;
+}
+.transport__photo-ph svg{ width:64px; height:64px; stroke: var(--aqua-200); opacity:.85; }
+
+/* price badge sits inside the frame — no overflow, no clipping */
+.transport__price{
+  position:absolute; left:20px; bottom:20px; z-index:2;
+  background:#fff; border:1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 20px;
+  box-shadow: var(--shadow-pop);
+  text-align:left;
+}
+.transport__price-num{
+  font-size:28px; font-weight:800; letter-spacing:-0.02em;
+  color: var(--navy-900); line-height:1;
+}
+.transport__price-num small{ font-size:14px; font-weight:600; color:var(--ink-500); }
+.transport__price-label{
+  margin-top:6px;
+  font-size:11.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+  color: var(--cyan-600);
+}
+
+/* summary column */
+.transport__content{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius: var(--radius-xl);
+  padding: 36px 34px;
+  display:flex; flex-direction:column;
+}
+.transport__content-label{
+  font-size:11.5px; font-weight:700;
+  letter-spacing:0.14em; text-transform:uppercase;
+  color: var(--ink-400);
+  margin-bottom:18px;
+}
+.transport__points{
+  list-style:none; padding:0; margin:0 0 28px;
+  display:flex; flex-direction:column; gap:14px;
+  font-size:15px; line-height:1.5; color:var(--ink-700);
+}
+.transport__points li{ position:relative; padding-left:26px; }
+.transport__points li::before{
+  content:""; position:absolute; left:0; top:7px;
+  width:10px; height:10px; border-radius:3px;
+  background: var(--cyan-500);
+  box-shadow: 0 0 0 4px rgba(57,214,232,0.14);
+}
+.transport__ctas{ display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:auto; }
+.transport__ctas .btn--ghost{ border-color: rgba(11,20,51,.18); color: var(--ink-700); }
+.transport__ctas .btn--ghost:hover{ border-color: var(--cyan-600); color: var(--cyan-600); }
+.transport__note{
+  margin: 22px 0 0; font-size:13.5px; line-height:1.6; color:var(--ink-400);
+  border-left:2px solid var(--cyan-500); padding-left:14px; text-wrap:pretty;
+}
+
+/* three even cards, same padding/radius/gap system as .svc */
+.transport__cards{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.tcard{
+  display:flex; flex-direction:column; align-items:flex-start;
+  background:#fff; border:1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background .35s ease;
+}
+.tcard:hover{
+  transform: translateY(-3px);
+  border-color: rgba(57,214,232,0.45);
+  background: linear-gradient(180deg, #fff 0%, var(--aqua-100) 130%);
+  box-shadow: var(--shadow-pop);
+}
+.tcard__icon{
+  flex:none;
+  width:52px; height:52px; border-radius:14px;
+  background: rgba(57,214,232,0.10); color: var(--cyan-600);
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:18px;
+}
+.tcard__icon svg{ width:28px; height:28px; }
+.tcard__title{ font-size:19px; font-weight:700; margin:0 0 10px; letter-spacing:-0.015em; line-height:1.25; }
+.tcard__desc{ font-size:14.5px; line-height:1.6; color:var(--ink-500); margin:0 0 20px; text-wrap:pretty; }
+.tcard__price{
+  margin-top:auto; display:inline-block;
+  font-size:13px; font-weight:700; color: var(--navy-900);
+  background: rgba(57,214,232,0.12);
+  border-radius:999px; padding:6px 14px;
+}
+
+@media (max-width: 1100px){
+  .transport__cards{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 980px){
+  .transport{ padding: 80px 0; }
+  .transport__layout{ grid-template-columns: 1fr; gap: 20px; }
+  .transport__photo{ aspect-ratio: 16 / 10; min-height:0; }
+  .transport__content{ padding: 32px; }
+}
+@media (max-width: 560px){
+  .transport__cards{ grid-template-columns: 1fr; }
+  .transport__content{ padding: 26px 24px; }
+  .tcard{ padding: 26px 24px; }
+  .transport__price{ left:14px; bottom:14px; padding:12px 16px; }
+  .transport__price-num{ font-size:24px; }
+}
 </style>
 </head>
 <body>
@@ -1181,6 +1470,7 @@ button{ font:inherit; cursor:pointer; }
     </a>
     <nav class="nav__links" aria-label="Glavni meni">
       <a href="#storitve">Storitve</a>
+      <a href="#prevozi">Prevozi <span class="nav__new">novo</span></a>
       <a href="#zakaj">Zakaj CleanLine</a>
       <a href="#postopek">Postopek</a>
       <a href="#reference">Reference</a>
@@ -1211,14 +1501,19 @@ button{ font:inherit; cursor:pointer; }
     <div class="hero__copy">
       <div class="eyebrow">
         <span class="eyebrow__dot"></span>
-        <span>Ljubljana · Vrhunski čistilni servis </span>
+        <span>Ljubljana · Čistilni servis in prevozi</span>
       </div>
+      <a href="#prevozi" class="hero__new">
+        <span class="hero__new-badge">Novo</span>
+        <span>Kombi prevozi, selitve in odvoz kosovnih odpadkov &mdash; 0,70 &euro;/km</span>
+        <svg class="hero__new-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
       <h1 class="hero__title">
         Pisarne, apartmaji in domovi <br/>
         <span class="hero__title-accent">v brezhibni čistoči</span>
       </h1>
       <p class="hero__sub">Za stranke, ki pričakujejo brezhibno čistočo, urejen videz prostorov in ekipo, ki dela tiho,
-natančno in vedno ob dogovorjenem času.</p>
+natančno in vedno ob dogovorjenem času. Na voljo so tudi <a href="#prevozi" class="hero__sub-link">kombi prevozi, selitve in odvoz kosovnih odpadkov</a> po vsej Sloveniji.</p>
 
       <div class="hero__ctas">
         <a href="tel:+38630254747" class="btn btn--primary btn--lg">
@@ -1274,6 +1569,9 @@ natančno in vedno ob dogovorjenem času.</p>
       <span>ČIŠČENJE DOMOV</span><span class="dot">·</span>
       <span>ČIŠČENJE ORDINACIJ</span><span class="dot">·</span>
       <span>ČIŠČENJE OKEN</span><span class="dot">·</span>
+      <span>KOMBI PREVOZI</span><span class="dot">·</span>
+      <span>SELITVE</span><span class="dot">·</span>
+      <span>ODVOZ KOSOVNIH ODPADKOV</span><span class="dot">·</span>
       <span>APARTMAJI</span><span class="dot">·</span>
       <span>AIRBNB</span><span class="dot">·</span>
       <span>PISARNE</span><span class="dot">·</span>
@@ -1281,6 +1579,9 @@ natančno in vedno ob dogovorjenem času.</p>
       <span>ČIŠČENJE DOMOV</span><span class="dot">·</span>
       <span>ČIŠČENJE ORDINACIJ</span><span class="dot">·</span>
       <span>ČIŠČENJE OKEN</span><span class="dot">·</span>
+      <span>KOMBI PREVOZI</span><span class="dot">·</span>
+      <span>SELITVE</span><span class="dot">·</span>
+      <span>ODVOZ KOSOVNIH ODPADKOV</span><span class="dot">·</span>
       <span>APARTMAJI</span><span class="dot">·</span>
       <span>AIRBNB</span><span class="dot">·</span>
       <span>PISARNE</span><span class="dot">·</span>
@@ -1288,6 +1589,9 @@ natančno in vedno ob dogovorjenem času.</p>
       <span>ČIŠČENJE DOMOV</span><span class="dot">·</span>
       <span>ČIŠČENJE ORDINACIJ</span><span class="dot">·</span>
       <span>ČIŠČENJE OKEN</span><span class="dot">·</span>
+      <span>KOMBI PREVOZI</span><span class="dot">·</span>
+      <span>SELITVE</span><span class="dot">·</span>
+      <span>ODVOZ KOSOVNIH ODPADKOV</span><span class="dot">·</span>
       <span>APARTMAJI</span><span class="dot">·</span>
       <span>AIRBNB</span><span class="dot">·</span>
       <span>PISARNE</span><span class="dot">·</span>
@@ -1295,6 +1599,9 @@ natančno in vedno ob dogovorjenem času.</p>
       <span>ČIŠČENJE DOMOV</span><span class="dot">·</span>
       <span>ČIŠČENJE ORDINACIJ</span><span class="dot">·</span>
       <span>ČIŠČENJE OKEN</span><span class="dot">·</span>
+      <span>KOMBI PREVOZI</span><span class="dot">·</span>
+      <span>SELITVE</span><span class="dot">·</span>
+      <span>ODVOZ KOSOVNIH ODPADKOV</span><span class="dot">·</span>
     </div>
   </div>
 </section>
@@ -1310,21 +1617,28 @@ natančno in vedno ob dogovorjenem času.</p>
 
     <div class="services__grid">
       <article class="svc svc--lg">
-        <div class="svc__icon" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26h20M9 26V14l7-8 7 8v12"/><path d="M13 26v-6h6v6"/><circle cx="20" cy="10" r="0.8" fill="currentColor"/><circle cx="23" cy="14" r="0.6" fill="currentColor"/></svg>
+        <div class="svc__main">
+          <div class="svc__head">
+            <div class="svc__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26h20M9 26V14l7-8 7 8v12"/><path d="M13 26v-6h6v6"/><circle cx="20" cy="10" r="0.8" fill="currentColor"/><circle cx="23" cy="14" r="0.6" fill="currentColor"/></svg>
+            </div>
+            <span class="svc__tag">Najbolj naročano</span>
+          </div>
+          <h3 class="svc__title">Generalno čiščenje</h3>
+          <p class="svc__desc">Temeljito enkratno čiščenje od stropa do tal — po selitvi, prenovi ali kadar prostor potrebuje popoln reset.</p>
+          <a href="#kontakt" class="svc__link">Povprašaj za generalno <span aria-hidden="true">→</span></a>
         </div>
-        <div class="svc__tag">Najbolj naročano</div>
-        <h3 class="svc__title">Generalno čiščenje</h3>
-        <p class="svc__desc">Temeljito enkratno čiščenje od stropa do tal — po selitvi, prenovi ali kadar prostor potrebuje popoln reset.</p>
-        <ul class="svc__bullets">
-          <li>Čiščenje oken in okvirjev</li>
-          <li>Razmaščevanje kuhinje in sanitarij</li>
-          <li>Čiščenje stikal, luči</li>
-          <li>Globinsko čiščenje oblazinjenega pohištva</li>
-          <li>Čiščenje vseh vidnih in nevidnih površin</li>
-          <li>Čiščenje kuhinjskih elementov</li>
-        </ul>
-        <a href="#kontakt" class="svc__link">Povprašaj za generalno <span aria-hidden="true">→</span></a>
+        <div class="svc__panel">
+          <div class="svc__panel-label">Kaj vključuje</div>
+          <ul class="svc__bullets">
+            <li>Čiščenje oken in okvirjev</li>
+            <li>Razmaščevanje kuhinje in sanitarij</li>
+            <li>Čiščenje stikal, luči</li>
+            <li>Globinsko čiščenje oblazinjenega pohištva</li>
+            <li>Čiščenje vseh vidnih in nevidnih površin</li>
+            <li>Čiščenje kuhinjskih elementov</li>
+          </ul>
+        </div>
       </article>
 
       <article class="svc">
@@ -1365,12 +1679,91 @@ natančno in vedno ob dogovorjenem času.</p>
     </div>
 
     <div class="services__foot">
-      <span>Iščete nekaj posebnega? Čistimo tudi po obrtniških delih, salone, ordinacije in skupne prostore večstanovanjskih hiš.</span>
-      <a href="#kontakt" class="link-cyan">Vprašaj za vašo situacijo →</a>
+      <span>Iščete nekaj posebnega? Čistimo tudi po obrtniških delih, salone, ordinacije in skupne prostore večstanovanjskih hiš. Poleg čiščenja opravljamo tudi kombi prevoze, selitve in odvoz kosovnih odpadkov.</span>
+      <a href="#prevozi" class="link-cyan">Poglej prevoze in selitve →</a>
     </div>
   </div>
 </section>
 
+
+<!-- ============ PREVOZI ============ -->
+<section class="transport" id="prevozi">
+  <div class="container">
+    <header class="section-head">
+      <span class="section-eyebrow">Prevozi <span class="is-new">Novo</span></span>
+      <h2 class="section-title">Kombi prevozi, selitve in odvoz kosovnih odpadkov <em>po vsej Sloveniji</em>.</h2>
+      <p class="section-lede">Z lastnim kombijem prevzamemo prevoz od vrat do vrat — pohištvo, gospodinjske aparate, gradbeni in kosovni material.</p>
+    </header>
+
+    <div class="transport__layout">
+      <div class="transport__visual">
+        <div class="transport__photo">
+          <div class="transport__photo-ph" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21V10h15v11"/><path d="M17 13h5.5l4.5 5v3h-3"/><circle cx="9" cy="22" r="2.4"/><circle cx="22" cy="22" r="2.4"/><path d="M11.4 21h8.2M2 21h4.6"/></svg>
+            <span>CleanLine kombi · prevozi po Sloveniji</span>
+          </div>
+          <img src="assets/kombi.jpg" alt="Kombi CleanLine Ljubljana za prevoze, selitve in odvoz kosovnih odpadkov po Sloveniji" loading="lazy" onerror="this.closest('.transport__photo').classList.add('is-empty')" />
+          <div class="transport__price">
+            <div class="transport__price-num">0,70 € <small>/ km</small></div>
+            <div class="transport__price-label">Kombi prevoz</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="transport__content">
+        <div class="transport__content-label">Kako poteka</div>
+        <ul class="transport__points">
+          <li>Prevoz od vrat do vrat po vsej Sloveniji — pohištvo, aparati, paketi in material.</li>
+          <li>Natovarjanje in raztovarjanje po dogovoru, z lastno ekipo.</li>
+          <li>Po selitvi lahko prevzamemo še generalno čiščenje starega prostora.</li>
+          <li>Ceno potrdimo vnaprej — brez naknadnih presenečenj.</li>
+        </ul>
+
+        <div class="transport__ctas">
+          <a href="tel:+38630254747" class="btn btn--primary btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+            Pokliči za prevoz
+          </a>
+          <a href="#kontakt" class="btn btn--ghost btn--lg">
+            Povprašaj za ceno
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <p class="transport__note">Cena 0,70 €/km velja za prevoz s kombijem po Sloveniji. Za selitve in odvoz kosovnih odpadkov pripravimo fiksno ponudbo vnaprej.</p>
+      </div>
+    </div>
+
+    <div class="transport__cards">
+      <article class="tcard">
+        <div class="tcard__icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21V10h15v11"/><path d="M17 13h5.5l4.5 5v3h-3"/><circle cx="9" cy="22" r="2.4"/><circle cx="22" cy="22" r="2.4"/><path d="M11.4 21h8.2M2 21h4.6"/></svg>
+        </div>
+        <h3 class="tcard__title">Kombi prevozi po Sloveniji</h3>
+        <p class="tcard__desc">Prevoz pohištva, aparatov, paketov in materiala od vrat do vrat. Natovarjanje in raztovarjanje po dogovoru.</p>
+        <span class="tcard__price">0,70 € / km</span>
+      </article>
+
+      <article class="tcard">
+        <div class="tcard__icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="12" width="24" height="14" rx="1.6"/><path d="M4 17h24M13 12V8h6v4M13 17v4h6v-4"/></svg>
+        </div>
+        <h3 class="tcard__title">Selitve stanovanj in pisarn</h3>
+        <p class="tcard__desc">Zapakiramo, prenesemo, prepeljemo in postavimo na novo lokacijo. Po selitvi lahko poskrbimo še za generalno čiščenje starega prostora.</p>
+        <span class="tcard__price">Cena po ogledu / dogovoru</span>
+      </article>
+
+      <article class="tcard">
+        <div class="tcard__icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11h18l-1.6 15.4H8.6z"/><path d="M4 11h24M12.5 7h7M13 16v6M19 16v6"/></svg>
+        </div>
+        <h3 class="tcard__title">Odvoz kosovnih odpadkov</h3>
+        <p class="tcard__desc">Izpraznitev stanovanj, kleti, garaž in podstrešij — staro pohištvo, aparati in navlaka. Odpadke odpeljemo v zbirni center.</p>
+        <span class="tcard__price">Cena po dogovoru</span>
+      </article>
+    </div>
+  </div>
+</section>
 
 <!-- ============ WHY CLEANLINE ============ -->
 <section class="why" id="zakaj">
@@ -1579,7 +1972,7 @@ natančno in vedno ob dogovorjenem času.</p>
   <div class="container faq__container">
     <header class="section-head">
       <span class="section-eyebrow">Pogosta vprašanja</span>
-      <h2 class="section-title">Pogosta vprašanja <em>o čiščenju v Ljubljani</em>.</h2>
+      <h2 class="section-title">Pogosta vprašanja <em>o čiščenju in prevozih</em>.</h2>
     </header>
 
     <div class="faq__list">
@@ -1632,6 +2025,26 @@ natančno in vedno ob dogovorjenem času.</p>
           <p>Pri rednih obiskih praviloma pošiljamo isto ekipo.</p>
         </div>
       </details>
+      <details class="qa">
+        <summary>
+          <span class="qa__q">Kako se obračuna kombi prevoz?</span>
+          <span class="qa__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="qa__a">
+          <p>Prevoz s kombijem obračunamo po prevoženem kilometru — 0,70 €/km. Pred izvedbo vam povemo okvirno število kilometrov in končno ceno, tako da veste, koliko boste plačali.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>
+          <span class="qa__q">Opravljate tudi selitve in odvoz kosovnih odpadkov?</span>
+          <span class="qa__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="qa__a">
+          <p>Da. Selimo stanovanja in pisarne ter odpeljemo kosovne odpadke — staro pohištvo, gospodinjske aparate in navlako iz kleti, garaž ali podstrešij. Za oboje pripravimo fiksno ponudbo vnaprej, po želji pa prostor po selitvi tudi generalno očistimo.</p>
+        </div>
+      </details>
+
     </div>
   </div>
 </section>
@@ -1641,17 +2054,17 @@ natančno in vedno ob dogovorjenem času.</p>
   <div class="container finalcta__inner">
     <div class="finalcta__text">
       <span class="section-eyebrow">Naslednji korak</span>
-      <h2 class="finalcta__title">Naroči čiščenje v Ljubljani — termin in ceno prejmete <em>še danes</em>.</h2>
+      <h2 class="finalcta__title">Naroči čiščenje ali prevoz — termin in ceno prejmete <em>še danes</em>.</h2>
       <p class="finalcta__sub">Jasen odgovor, okvirna cena in prvi možni termini.</p>
     </div>
     <form class="finalcta__form" id="contact-form">
       <label class="field field--full">
         <span>Zadeva</span>
-        <input type="text" name="subject" placeholder="Povpraševanje za čiščenje pisarne" required />
+        <input type="text" name="subject" placeholder="Povpraševanje za čiščenje ali prevoz" required />
       </label>
       <label class="field field--full">
         <span>Vsebina</span>
-        <textarea rows="5" name="message" placeholder="Opišite prostor, vrsto čiščenja in kdaj bi potrebovali storitev..." required></textarea>
+        <textarea rows="5" name="message" placeholder="Opišite prostor in vrsto čiščenja — ali pri prevozu relacijo, kaj je treba prepeljati in kdaj..." required></textarea>
       </label>
       <button class="btn btn--primary btn--lg" type="submit">Pridobi ponudbo</button>
       <div class="finalcta__or">ali</div>
@@ -1671,7 +2084,7 @@ natančno in vedno ob dogovorjenem času.</p>
   <div class="container footer__inner">
     <div class="footer__brand">
       <img src="assets/logo.jpg" alt="CleanLine Ljubljana" class="footer__logo" loading="lazy" />
-      <p class="footer__tag">Profesionalna čistoča za pisarne, apartmaje in domove v Ljubljani in okolici.</p>
+      <p class="footer__tag">Čistilni servis in prevozi — čistoča za pisarne, apartmaje in domove v Ljubljani ter kombi prevozi, selitve in odvoz kosovnih odpadkov po vsej Sloveniji.</p>
       <div class="footer__hours">
         <div class="footer__hours-label">Delovni čas</div>
         <div>Pon&ndash;Pet &nbsp;07:00&ndash;22:00</div>
@@ -1690,6 +2103,9 @@ natančno in vedno ob dogovorjenem času.</p>
         <li><a href="#storitve">Čiščenje stanovanj</a></li>
         <li><a href="#storitve">Čiščenje po gradbenih delih</a></li>
         <li><a href="#storitve">Čiščenje oken</a></li>
+        <li><a href="#prevozi">Kombi prevozi (0,70 €/km)</a></li>
+        <li><a href="#prevozi">Selitve stanovanj in pisarn</a></li>
+        <li><a href="#prevozi">Odvoz kosovnih odpadkov</a></li>
       </ul>
     </div>
 
@@ -1740,6 +2156,14 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
     + '?subject=' + encodeURIComponent(subject)
     + '&body='    + encodeURIComponent(message);
 });
+
+// Kombi fotografija — dokler datoteke ni, pokaži nadomestni okvir
+var vanPhoto = document.querySelector('.transport__photo');
+if (vanPhoto) {
+  var vanImg = vanPhoto.querySelector('img');
+  vanImg.addEventListener('error', function() { vanPhoto.classList.add('is-empty'); });
+  if (vanImg.complete && vanImg.naturalWidth === 0) { vanPhoto.classList.add('is-empty'); }
+}
 
 // FAQ smooth open/close
 document.querySelectorAll('.qa').forEach(function(details) {
